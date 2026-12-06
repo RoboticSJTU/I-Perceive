@@ -4,7 +4,7 @@
 
 Yongxi Huang, Zhuohang Wang, Wenjing Tang, Xinyu He, Cewu Lu, Panpan Cai · NeurIPS 2026
 
-[Paper](https://arxiv.org/abs/2603.00600) · [Project page and online demo](https://roboticsjtu.github.io/I-Perceive-Page/)
+[Paper](https://arxiv.org/abs/2603.00600) · [Project page](https://roboticsjtu.github.io/I-Perceive-Page/)
 
 I-Perceive predicts a target camera viewpoint from a language instruction, a query image showing the current view, and optional context images of the same scene. It combines Qwen3-VL features with multi-view geometry through cross-attention.
 
@@ -18,7 +18,7 @@ python -m pip install .
 
 ## Predict a viewpoint
 
-Supply a local Hugging Face-format I-Perceive model directory containing the model configuration, weights, tokenizer, chat template and processor files. This repository contains the model implementation and inference code only. The project page also provides a hosted inference interface.
+Supply a local Hugging Face-format I-Perceive model directory containing the model configuration, weights, tokenizer, chat template and processor files. This repository contains the model implementation and inference code only.
 
 ```sh
 iperceive --model /path/to/iperceive-model \
